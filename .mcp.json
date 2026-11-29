@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flashcards": {
+      "type": "http",
+      "url": "https://cards.jaylol.com/mcp"
+    }
+  }
+}

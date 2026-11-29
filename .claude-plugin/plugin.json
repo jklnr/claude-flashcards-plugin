@@ -1,0 +1,19 @@
+{
+  "name": "flashcards",
+  "version": "0.1.0",
+  "description": "Create, organize, search, and review spaced-repetition flashcards in Claude with FSRS-5 scheduling.",
+  "author": {
+    "name": "Jay Kelner"
+  },
+  "homepage": "https://github.com/jklnr/claude-flashcards-plugin",
+  "repository": "https://github.com/jklnr/claude-flashcards-plugin",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "flashcards",
+    "spaced-repetition",
+    "fsrs",
+    "study",
+    "memory"
+  ]
+}

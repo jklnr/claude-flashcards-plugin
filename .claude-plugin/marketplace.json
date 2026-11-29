@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "flashcards-marketplace",
+  "version": "0.1.0",
+  "description": "Spaced-repetition flashcards plugin for Claude",
+  "owner": {
+    "name": "Jay Kelner"
+  },
+  "plugins": [
+    {
+      "name": "flashcards",
+      "version": "0.1.0",
+      "description": "Create, organize, search, and review spaced-repetition flashcards in Claude with FSRS-5 scheduling.",
+      "author": {
+        "name": "Jay Kelner"
+      },
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
